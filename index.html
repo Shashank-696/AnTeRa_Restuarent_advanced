@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AnTeRa Kitchen & Bar – Premium dining experience with authentic flavors, handcrafted cocktails, and elegant ambience in Hyderabad.">
+  <title>AnTeRa Kitchen & Bar | Fine Dining Experience</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="logo">
+      <img src="assets/logo-dark.png" alt="AnTeRa Kitchen & Bar Logo">
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-page="home">Home</a>
+      <a href="#about" class="nav-link" data-page="about">About</a>
+      <a href="#menu" class="nav-link" data-page="menu">Menu</a>
+      <a href="#gallery" class="nav-link" data-page="gallery">Gallery</a>
+      <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+      <a href="#contact" class="nav-link order-btn" data-page="contact">Order Now</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ PAGE: HOME ============ -->
+  <main>
+    <section class="page active" id="page-home">
+
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+          <p class="hero-subtitle animate-on-scroll">✦ Made With Love ✦</p>
+          <h1 class="hero-title animate-on-scroll">Exquisite<br><span class="gold-text">Culinary Art</span></h1>
+          <p class="hero-desc animate-on-scroll">Where every dish tells a story of passion, tradition, and flavor</p>
+          <div class="hero-buttons animate-on-scroll">
+            <a href="#menu" class="btn btn-primary" data-page="menu">Explore Menu</a>
+            <a href="#contact" class="btn btn-outline" data-page="contact">Reserve Table</a>
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <div class="mouse"><div class="wheel"></div></div>
+          <p>Scroll Down</p>
+        </div>
+      </div>
+
+      <!-- Welcome Section -->
+      <section class="section welcome-section">
+        <div class="section-header animate-on-scroll">
+          <p class="section-tag">Welcome</p>
+          <h2 class="section-title">AnTeRa <span class="gold-text">Kitchen & Bar</span></h2>
+          <div class="section-divider"><span></span><span class="diamond">◆</span><span></span></div>
+        </div>
+        <div class="welcome-grid">
+          <div class="welcome-text animate-on-scroll">
+            <p>For the first time in our city, enjoy a wide variety of traditional delicacies and signature recipes all under one roof.</p>
+            <p>We are dedicated to bringing you the rich culinary heritage of multiple regions with authentic flavors and carefully selected ingredients.</p>
+            <p>While you enjoy our delicious delicacies, complement your meal with refreshing beverages of your choice and create memorable moments with us.</p>
+          </div>
+          <div class="welcome-stats animate-on-scroll">
+            <div class="stat-card">
+              <span class="stat-number" data-target="15">0</span><span class="stat-suffix">+</span>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="200">0</span><span class="stat-suffix">+</span>
+              <p>Menu Items</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="50">0</span><span class="stat-suffix">K+</span>
+              <p>Happy Guests</p>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="25">0</span><span class="stat-suffix">+</span>
+              <p>Expert Chefs</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Food Showcase -->
+      <section class="section food-showcase">
+        <div class="section-header animate-on-scroll">
+          <p class="section-tag">Specialties</p>
+          <h2 class="section-title">Our <span class="gold-text">Signature Dishes</span></h2>
+          <div class="section-divider"><span></span><span class="diamond">◆</span><span></span></div>
+        </div>
+        <div class="food-cards">
+          <div class="food-card animate-on-scroll">
+            <div class="food-card-img">
+              <img src="assets/1 (1).jpg" alt="Fresh healthy food">
+              <div class="food-card-overlay">
+                <a href="#menu" class="btn btn-primary btn-sm" data-page="menu">View Menu</a>
+              </div>
+            </div>
+            <div class="food-card-info">
+              <h3>Start Eating Better</h3>
+              <p>Fresh ingredients, bold flavors, healthier choices</p>
+            </div>
+          </div>
+          <div class="food-card animate-on-scroll">
+            <div class="food-card-img">
+              <img src="assets/2.jpg" alt="Quality cuisine">
+              <div class="food-card-overlay">
+                <a href="#menu" class="btn btn-primary btn-sm" data-page="menu">View Menu</a>
+              </div>
+            </div>
+            <div class="food-card-info">
+              <h3>Quality Is The Heart</h3>
+              <p>Every dish crafted with precision and love</p>
+            </div>
+          </div>
+          <div class="food-card animate-on-scroll">
+            <div class="food-card-img">
+              <img src="assets/3.jpg" alt="Hot ready food">
+              <div class="food-card-overlay">
+                <a href="#menu" class="btn btn-primary btn-sm" data-page="menu">View Menu</a>
+              </div>
+            </div>
+            <div class="food-card-info">
+              <h3>Hot & Ready To Serve</h3>
+              <p>Prepared fresh and served at the perfect moment</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mission & Vision -->
+      <section class="section mission-section">
+        <div class="mission-grid">
+          <div class="mission-images animate-on-scroll">
+            <img src="assets/s3.jpg" alt="Restaurant interior" class="mission-img-1">
+            <img src="assets/s4.jpg" alt="Chef preparing food" class="mission-img-2">
+          </div>
+          <div class="mission-text animate-on-scroll">
+            <p class="section-tag">Our Philosophy</p>
+            <h2 class="section-title">Mission & <span class="gold-text">Vision</span></h2>
+            <div class="section-divider left"><span></span><span class="diamond">◆</span><span></span></div>
+            <p>We aim to serve original and flavorful delicacies using authentic spices and fresh ingredients sourced from trusted suppliers.</p>
+            <p>Our vision is to become a favorite dining destination for people who love delicious food, warm hospitality, and a pleasant ambience.</p>
+            <a href="#about" class="btn btn-primary" data-page="about">Learn More</a>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============ PAGE: ABOUT ============ -->
+    <section class="page" id="page-about">
+      <div class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920')">
+        <div class="hero-overlay"></div>
+        <div class="page-hero-content animate-on-scroll">
+          <p class="section-tag">Our Story</p>
+          <h1>About <span class="gold-text">Us</span></h1>
+        </div>
+      </div>
+
+      <section class="section welcome-section">
+        <div class="section-header animate-on-scroll">
+          <p class="section-tag">Welcome</p>
+          <h2 class="section-title">AnTeRa <span class="gold-text">Kitchen & Bar</span></h2>
+          <div class="section-divider"><span></span><span class="diamond">◆</span><span></span></div>
+        </div>
+        <div class="about-story animate-on-scroll">
+          <p>For the first time in our city, enjoy a wide variety of traditional delicacies and signature recipes all under one roof.</p>
+          <p>Royal Spice Restaurant is dedicated to bringing you the rich culinary heritage of multiple regions with authentic flavors and carefully selected ingredients.</p>
+          <p>We strive to serve original, flavorful dishes prepared with handpicked spices and fresh produce, delivering a true taste of tradition in every bite.</p>
+          <p>For those who love great food in a warm and elegant ambience, Royal Spice becomes your perfect destination.</p>
+          <p>While you enjoy our delicious delicacies, complement your meal with refreshing beverages of your choice and create memorable moments with us.</p>
+        </div>
+      </section>
+
+      <section class="section features-section">
+        <div class="features-grid">
+          <div class="feature-card animate-on-scroll">
+            <div class="feature-icon">
+              <img src="assets/1.png" alt="Daily Fresh Menus">
+            </div>
+            <h3>Daily Fresh Menus</h3>
+            <p>AnTeRa Kitchen & Bar helps you treat yourself with a different meal everyday, thanks to our menus and our awesome creative chefs!</p>
+          </div>
+          <div class="feature-card animate-on-scroll">
+            <div class="feature-icon">
+              <img src="assets/2.png" alt="Fresh Ingredients">
+            </div>
+            <h3>Fresh Ingredients</h3>
+            <p>When cooking with fresh ingredients, your food can retain a lot more nutrients compared to processed foods.</p>
+          </div>
+          <div class="feature-card animate-on-scroll">
+            <div class="feature-icon">
+              <img src="assets/3.png" alt="Tasty Meals">
+            </div>
+            <h3>Tasty Meals</h3>
+            <p>AnTeRa Kitchen & Bar creative chefs use fresh and seasonal ingredients to make affordable, tasty and nourishing meals.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============ PAGE: MENU ============ -->
+    <section class="page" id="page-menu">
+      <div class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920')">
+        <div class="hero-overlay"></div>
+        <div class="page-hero-content animate-on-scroll">
+          <p class="section-tag">Flavors</p>
+          <h1>Our <span class="gold-text">Menu</span></h1>
+        </div>
+      </div>
+
+      <section class="section menu-section">
+        <div class="section-header animate-on-scroll">
+          <p class="section-tag">What We Serve</p>
+          <h2 class="section-title">Explore Our <span class="gold-text">Menu</span></h2>
+          <div class="section-divider"><span></span><span class="diamond">◆</span><span></span></div>
+        </div>
+
+        <div class="menu-tabs animate-on-scroll">
+          <button class="menu-tab active" data-filter="all">All</button>
+          <button class="menu-tab" data-filter="food">Food Menu</button>
+          <button class="menu-tab" data-filter="drinks">Drinks</button>
+        </div>
+
+        <div class="menu-content">
+          <div class="menu-item food animate-on-scroll" data-category="food">
+            <img src="assets/menu1.jpg" alt="Food Menu">
+          </div>
+          <div class="menu-drinks-grid" data-category="drinks">
+            <div class="drink-card animate-on-scroll">
+              <img src="assets/drink1.jpg" alt="Signature Cocktail">
+              <div class="drink-info">
+                <h3>Signature Cocktails</h3>
+                <p>Handcrafted with premium spirits</p>
+              </div>
+            </div>
+            <div class="drink-card animate-on-scroll">
+              <img src="assets/drink2.jpg" alt="Classic Beverages">
+              <div class="drink-info">
+                <h3>Classic Beverages</h3>
+                <p>Timeless favorites, perfected</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ============ PAGE: GALLERY ============ -->
+    <section class="page" id="page-gallery">
+      <div class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1550966871-3ed3cdb51f3a?w=1920')">
+        <div class="hero-overlay"></div>
+        <div class="page-hero-content animate-on-scroll">
+          <p class="section-tag">Visual Journey</p>
+          <h1>Our <span class="gold-text">Gallery</span></h1>
+        </div>
+      </div>
+
+      <section class="section gallery-section">
+        <div class="section-header animate-on-scroll">
+          <p class="section-tag">Moments</p>
+          <h2 class="section-title">AnTeRa <span class="gold-text">Kitchen & Bar</span></h2>
+          <div class="section-divider"><span></span><span class="diamond">◆</span><span></span></div>
+        </div>
+
+        <div class="gallery-tabs animate-on-scroll">
+          <button class="gallery-tab active" data-filter="all">All</button>
+          <button class="gallery-tab" data-filter="food">Food</button>
+          <button class="gallery-tab" data-filter="drinks">Drinks</button>
+        </div>
+
+        <div class="gallery-masonry" id="galleryGrid">
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/1.jpg" alt="Gallery 1"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/2.jpg" alt="Gallery 2"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/3.jpg" alt="Gallery 3"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/4.jpg" alt="Gallery 4"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/5.jpg" alt="Gallery 5"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/6.jpg" alt="Gallery 6"></div>
+          <div class="gallery-item drinks animate-on-scroll" data-category="drinks"><img src="assets/gallery/7.jpg" alt="Gallery 7"></div>
+          <div class="gallery-item drinks animate-on-scroll" data-category="drinks"><img src="assets/gallery/8.jpg" alt="Gallery 8"></div>
+          <div class="gallery-item drinks animate-on-scroll" data-category="drinks"><img src="assets/gallery/9.jpg" alt="Gallery 9"></div>
+          <div class="gallery-item drinks animate-on-scroll" data-category="drinks"><img src="assets/gallery/10.jpg" alt="Gallery 10"></div>
+          <div class="gallery-item drinks animate-on-scroll" data-category="drinks"><img src="assets/gallery/11.jpg" alt="Gallery 11"></div>
+          <div class="gallery-item drinks animate-on-scroll" data-category="drinks"><img src="assets/gallery/12.jpg" alt="Gallery 12"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/13.jpg" alt="Gallery 13"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/14.jpg" alt="Gallery 14"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/15.jpg" alt="Gallery 15"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/16.jpg" alt="Gallery 16"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/17.jpg" alt="Gallery 17"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/18.jpg" alt="Gallery 18"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/19.jpg" alt="Gallery 19"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/20.jpg" alt="Gallery 20"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/21.jpg" alt="Gallery 21"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/22.jpg" alt="Gallery 22"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/23.jpg" alt="Gallery 23"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/24.jpg" alt="Gallery 24"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/25.jpg" alt="Gallery 25"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/26.jpg" alt="Gallery 26"></div>
+          <div class="gallery-item food animate-on-scroll" data-category="food"><img src="assets/gallery/27.jpg" alt="Gallery 27"></div>
+        </div>
+      </section>
+
+      <!-- Lightbox -->
+      <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+        <img src="" alt="Gallery preview" id="lightboxImg">
+      </div>
+    </section>
+
+    <!-- ============ PAGE: CONTACT ============ -->
+    <section class="page" id="page-contact">
+      <div class="page-hero" style="background-image: url('https://images.unsplash.com/photo-1559329007-40df8a9345d8?w=1920')">
+        <div class="hero-overlay"></div>
+        <div class="page-hero-content animate-on-scroll">
+          <p class="section-tag">Get In Touch</p>
+          <h1>Contact <span class="gold-text">Us</span></h1>
+        </div>
+      </div>
+
+      <section class="section contact-section">
+        <div class="contact-grid">
+          <div class="contact-info animate-on-scroll">
+            <h2>Let's <span class="gold-text">Connect</span></h2>
+            <p class="contact-tagline">For the first time in Hyderabad — Andhra, Telangana & Rayalaseema delicacies under one roof!</p>
+
+            <div class="contact-card">
+              <div class="contact-icon">📍</div>
+              <div>
+                <h4>Address</h4>
+                <p>No 265/A, Plot, Road Number 10, Jubilee Hills, Hyderabad, Telangana 500033</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4>Phone</h4>
+                <p>7799200890</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <h4>Email</h4>
+                <p>shashank@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-icon">📸</div>
+              <div>
+                <h4>Follow Us</h4>
+                <a href="https://www.instagram.com/antera_hyd/?hl=en" target="_blank" rel="noopener" class="social-link">@antera_hyd</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap animate-on-scroll">
+            <h3>Send Us a <span class="gold-text">Message</span></h3>
+            <form id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="text" id="firstName" placeholder=" " required>
+                  <label for="firstName">First Name</label>
+                </div>
+                <div class="form-group">
+                  <input type="text" id="lastName" placeholder=" " required>
+                  <label for="lastName">Last Name</label>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="email" id="email" placeholder=" " required>
+                  <label for="email">Email</label>
+                </div>
+                <div class="form-group">
+                  <input type="tel" id="phone" placeholder=" ">
+                  <label for="phone">Phone</label>
+                </div>
+              </div>
+              <div class="form-group">
+                <textarea id="message" rows="5" placeholder=" " required></textarea>
+                <label for="message">Message</label>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                <span>Send Message</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2L15 22L11 13L2 9L22 2Z"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-dark.png" alt="AnTeRa Logo" class="footer-logo">
+        <p>Premium dining experience with authentic flavors, handcrafted cocktails, and elegant ambience.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#home" data-page="home">Home</a>
+        <a href="#about" data-page="about">About Us</a>
+        <a href="#menu" data-page="menu">Menu</a>
+        <a href="#gallery" data-page="gallery">Gallery</a>
+        <a href="#contact" data-page="contact">Contact</a>
+      </div>
+      <div class="footer-hours">
+        <h4>Opening Hours</h4>
+        <p>Monday – Friday: 11am – 11pm</p>
+        <p>Saturday – Sunday: 10am – 12am</p>
+        <p>Happy Hours: 5pm – 7pm</p>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>Jubilee Hills, Hyderabad</p>
+        <p>7799200890</p>
+        <p>shashank@gmail.com</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 AnTeRa Kitchen & Bar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
